@@ -1,5 +1,11 @@
+import type { Metadata } from "next";
 import "./globals.css";
 import StyledComponentsRegistry from "./lib/StyledComponentsRegistry";
+
+export const metadata: Metadata = {
+  title: "Protocolos de Troca Justa",
+  description: "Um guia para trocar dados sem precisar confiar.",
+};
 
 export default function RootLayout({
   children,
