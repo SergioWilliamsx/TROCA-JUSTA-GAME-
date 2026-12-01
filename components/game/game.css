@@ -1022,7 +1022,30 @@
   }
 
   .game-page .topbar {
-    height: 66px;
+    height: auto;
+    min-height: 66px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "brand status"
+      "back back";
+    gap: 12px;
+    padding: 12px 0;
+  }
+
+  .game-page .topbar > .brand-logo {
+    grid-area: brand;
+    min-width: 0;
+  }
+
+  .game-page .topbar > .back-home {
+    grid-area: back;
+    justify-self: start;
+  }
+
+  .game-page .topbar > .top-status {
+    grid-area: status;
+    justify-self: end;
   }
 
   .game-page .top-status strong {
