@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 import styled from "styled-components";
 
 const StyledLinhasuperior = styled.div`
@@ -262,7 +263,7 @@ const StyledChamadaLerartigooriginal = styled.a`
   }
 `;
 
-const StyledChamadaLerartigooriginal01 = styled.a`
+const StyledChamadaLerartigooriginal01 = styled(Link)`
   box-sizing: border-box;
   flex: 1 1 0;
   min-width: 0;
@@ -429,7 +430,7 @@ export const Component04OArtigo = () => {
               <StyledChamadaLerartigooriginal href="https://journals-sol.sbc.org.br/index.php/isys/article/view/6859" target="_blank" rel="noopener noreferrer">
                 <StyledLEROARTIGOORIGINAL><StyledLeroartigooriginalspan>LER O ARTIGO ORIGINAL          </StyledLeroartigooriginalspan></StyledLEROARTIGOORIGINAL>
               </StyledChamadaLerartigooriginal>
-              <StyledChamadaLerartigooriginal01 href="/jogo">
+              <StyledChamadaLerartigooriginal01 href="/jogo/">
                 <div><StyledLeroartigooriginal01span>JOGAR AGORA [ ↗ ]</StyledLeroartigooriginal01span></div>
               </StyledChamadaLerartigooriginal01>
             </StyledFrame3>
