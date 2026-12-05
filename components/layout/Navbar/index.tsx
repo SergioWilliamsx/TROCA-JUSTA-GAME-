@@ -7,9 +7,9 @@ import { useState } from "react";
 
 const links = [
   { label: "INÍCIO", href: "#inicio" },
-  { label: "O DILEMA E A ARQUITETURA", href: "#dilema" },
-  { label: "O PROTOCOLO NA PRÁTICA", href: "#protocolo" },
-  { label: "PROVAS E DESEMPENHO", href: "#provas" },
+  { label: "O MODELO", href: "#dilema" },
+  { label: "O PROTOCOLO", href: "#protocolo" },
+  { label: "A PESQUISA", href: "#provas" },
   { label: "O ARTIGO", href: "#artigo" },
 ];
 
