@@ -15,8 +15,6 @@ export default function Home() {
       <Component01AsRegrasDaVida />
       <Component02MundosPossVeis />
       <Component03MedirOQuePareceVivo />
-      <Component041ContextualizacaoEObjetivos />
-      <Component042SinteseCientifica />
       <Component04OArtigo />
       <Component041ContextualizacaoEObjetivos />
       <Component042SinteseCientifica />
