@@ -411,10 +411,10 @@ export const Component04OArtigo = () => {
               <StyledConwaysGameofLifeasanAnaloguetoaHabitableWor><StyledConwaysgameoflifeasananaloguetoahabitableworspan>Implementação e Análise de um protocolo de sincronização para Troca Justa com justiça forte e privacidade</StyledConwaysgameoflifeasananaloguetoahabitableworspan></StyledConwaysGameofLifeasanAnaloguetoaHabitableWor>
             </StyledRowImplementaoeAnlisedeu>
             <StyledRowDhileaneQuixabeiraMailso>
-              <StyledJAMESMcCRUMTERENCEPKEE><StyledJamesmccrumterencepkeespan>Dhileane Quixabeira + Mailson Teles-Borges + Fabricia Roos-Frantz + RafaelZ. Frantz1 + Sandro Sawicki</StyledJamesmccrumterencepkeespan></StyledJAMESMcCRUMTERENCEPKEE>
+              <StyledJAMESMcCRUMTERENCEPKEE><StyledJamesmccrumterencepkeespan>Dhileane Quixabeira + Mailson Teles-Borges + Fabricia Roos-Frantz + RafaelZ. Frantz1 + Sandro Sawicki (UNIJUÍ)</StyledJamesmccrumterencepkeespan></StyledJAMESMcCRUMTERENCEPKEE>
             </StyledRowDhileaneQuixabeiraMailso>
             <StyledRowiSysRevistaBrasileirade>
-              <StyledProceedingsoftheInternationalAstronomicalUnionVol><StyledProceedingsoftheinternationalastronomicalunionvolspan01>iSys – Revista Brasileira de Sistemas de Informação (SBC)</StyledProceedingsoftheinternationalastronomicalunionvolspan01><StyledProceedingsoftheinternationalastronomicalunionvolspan02>               Vol. 19 · Nº 1 · pp. 1:1–1:32 · publicação online: abril de 2026</StyledProceedingsoftheinternationalastronomicalunionvolspan02></StyledProceedingsoftheInternationalAstronomicalUnionVol>
+              <StyledProceedingsoftheInternationalAstronomicalUnionVol><StyledProceedingsoftheinternationalastronomicalunionvolspan01>iSys – Revista Brasileira de Sistemas de Informação (SBC)</StyledProceedingsoftheinternationalastronomicalunionvolspan01><StyledProceedingsoftheinternationalastronomicalunionvolspan02>              Vol. 19 · Nº 1 · pp. 1:1–1:32 · publicação online: abril de 2026</StyledProceedingsoftheinternationalastronomicalunionvolspan02></StyledProceedingsoftheInternationalAstronomicalUnionVol>
             </StyledRowiSysRevistaBrasileirade>
             <StyledRowDOI105753isys20266859>
               <StyledDOI101017S1743921324001662><StyledDoi101017s1743921324001662span>DOI: 10.5753/isys.2026.6859</StyledDoi101017s1743921324001662span></StyledDOI101017S1743921324001662>
