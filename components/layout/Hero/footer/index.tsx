@@ -67,10 +67,24 @@ const StyledFooter = styled.div`
 
 export const Footer = () => {
   return (
-    <StyledFooter>
-      <Styled01REGRASLOCAIS><Styled01regraslocaisspan>01 / REGRAS LOCAIS</Styled01regraslocaisspan></Styled01REGRASLOCAIS>
-      <Styled02PADRESEMERGENTES><Styled02padresemergentesspan>02 / PADRÕES EMERGENTES</Styled02padresemergentesspan></Styled02PADRESEMERGENTES>
-      <Styled03MUNDOSHABITVEIS><Styled03mundoshabitveisspan>03 / MUNDOS HABITÁVEIS</Styled03mundoshabitveisspan></Styled03MUNDOSHABITVEIS>
-    </StyledFooter>
-  );
+  <StyledFooter>
+    <Styled01REGRASLOCAIS>
+      <Styled01regraslocaisspan>
+        01 / REGRAS DA TROCA
+      </Styled01regraslocaisspan>
+    </Styled01REGRASLOCAIS>
+
+    <Styled02PADRESEMERGENTES>
+      <Styled02padresemergentesspan>
+        02 / SINCRONIZAÇÃO
+      </Styled02padresemergentesspan>
+    </Styled02PADRESEMERGENTES>
+
+    <Styled03MUNDOSHABITVEIS>
+      <Styled03mundoshabitveisspan>
+        03 / JUSTIÇA E PRIVACIDADE
+      </Styled03mundoshabitveisspan>
+    </Styled03MUNDOSHABITVEIS>
+  </StyledFooter>
+);
 };
